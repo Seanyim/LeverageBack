@@ -1,7 +1,7 @@
 # 🚀 LeverageBack
 
 [![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/apache-2-0)
 [![Update Log](https://img.shields.io/badge/Updates-View%20Log-orange)](./updates.md)
 
 **LeverageBack** is a high-performance quantitative backtesting suite designed to simulate leveraged investment strategies. It transforms historical market data into actionable risk-adjusted insights, featuring an AI-powered advisory layer to help investors navigate the complexities of leveraged volatility.
